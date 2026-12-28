@@ -1,0 +1,55 @@
+Business Questions
+------------------------------------------------
+
+Question 1: How do the average base stats of 4-star and 5-star characters differ?
+
+The average HP of 5-star characters is 12.52% higher than 4-star characters.
+The average ATK of 5-star characters is 24.59% higher than 4-star characters.
+The average DEF of 5-star characters is 4.55% higher than 4-star characters.
+
+Question 2: Which element and weapon combinations are the most and least common?
+
+The most common element and weapon combinations are:
+vision  weapon_type
+Hydro   Sword          6
+
+The least common element and weapon combinations are:
+vision  weapon_type
+Hydro   Claymore       0
+
+The least common existing element and weapon combinations are:
+vision  weapon_type
+Anemo   Claymore       1
+        Polearm        1
+Dendro  Claymore       1
+        Polearm        1
+Geo     Bow            1
+        Catalyst       1
+Hydro   Polearm        1
+Pyro    Sword          1
+
+Question 3: Which ascension bonuses are the most common, and how do bonus values compare within the same stat type?
+
+The most common ascension bonuses are:
+ascension
+ATK    23
+
+The average, minimum, maximum and difference within each ascension bonus type are:
+                           mean   min    max  difference
+ascension          unit                                 
+ATK                %      24.21  24.0   28.8         4.8
+HP                 %      25.31  24.0   28.8         4.8
+CRIT Rate          %      19.20  19.2   19.2         0.0
+CRIT DMG           %      38.40  38.4   38.4         0.0
+Elemental Mastery  Flat  102.40  96.0  115.2        19.2
+Energy Recharge    %      29.35  26.7   32.0         5.3
+Geo DMG Bonus      %      26.40  24.0   28.8         4.8
+Anemo DMG Bonus    %      24.00  24.0   24.0         0.0
+Healing Bonus      %      22.20  22.2   22.2         0.0
+Hydro DMG Bonus    %      28.80  28.8   28.8         0.0
+Dendro DMG Bonus   %      28.80  28.8   28.8         0.0
+Cryo DMG Bonus     %      26.40  24.0   28.8         4.8
+Pyro DMG Bonus     %      26.40  24.0   28.8         4.8
+DEF                %      30.00  30.0   30.0         0.0
+Electro DMG Bonus  %      24.00  24.0   24.0         0.0
+Physical DMG Bonus %      30.00  30.0   30.0         0.0

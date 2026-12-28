@@ -1,0 +1,85 @@
+character_name,rarity,region,vision,weapon_type,release_date,limited,hp_90_90,atk_90_90,def_90_90,ascension,special_6
+Albedo,5,Mondstadt,Geo,Sword,2020-12-23,True,13226,251,876,Geo DMG Bonus,28.8%
+Alhaitham,5,Sumeru,Dendro,Sword,2023-01-18,True,13348,313,781,Dendro DMG Bonus,28.8%
+Aloy,5,Unknown,Cryo,Bow,2021-09-01,Unknown,10899,234,676,Cryo DMG Bonus,28.8%
+Amber,4,Mondstadt,Pyro,Bow,2020-09-28,False,9461,223,601,ATK,24.0%
+Arataki Itto,5,Inazuma,Geo,Claymore,2021-12-14,True,12858,227,959,CRIT Rate,19.2%
+Baizhu,5,Liyue,Dendro,Catalyst,2023-05-02,True,13348,192,499,HP,28.8%
+Barbara,4,Mondstadt,Hydro,Catalyst,2020-09-28,False,9787,159,669,HP,24.0%
+Beidou,4,Liyue,Electro,Claymore,2020-09-28,False,13050,225,648,Electro DMG Bonus,24.0%
+Bennett,4,Mondstadt,Pyro,Sword,2020-09-28,False,12397,191,771,Energy Recharge,26.7%
+Candace,4,Sumeru,Hydro,Polearm,2022-09-28,False,10874,212,682,HP,24.0%
+Charlotte,4,Fontaine,Cryo,Catalyst,2023-11-08,False,10766,173,546,ATK,24.0%
+Chongyun,4,Liyue,Cryo,Claymore,2020-09-28,False,10984,223,648,ATK,24.0%
+Collei,4,Sumeru,Dendro,Bow,2022-08-24,False,9787,199,600,ATK,24.0%
+Cyno,5,Sumeru,Electro,Polearm,2022-09-28,True,12490,318,859,CRIT DMG,38.4%
+Dehya,5,Sumeru,Pyro,Claymore,2023-03-01,False,15674,265,627,HP,28.8%
+Diluc,5,Mondstadt,Pyro,Claymore,2020-09-28,False,12981,335,784,CRIT Rate,19.2%
+Diona,4,Mondstadt,Cryo,Bow,2020-11-11,False,9570,212,601,Cryo DMG Bonus,24.0%
+Dori,4,Sumeru,Electro,Claymore,2022-09-09,False,12397,223,723,HP,24.0%
+Eula,5,Mondstadt,Cryo,Claymore,2021-05-18,True,13226,342,751,CRIT DMG,38.4%
+Faruzan,4,Sumeru,Anemo,Bow,2023-12-07,False,9569,196,627,ATK,24.0%
+Fischl,4,Mondstadt,Electro,Bow,2020-09-28,False,9189,244,594,ATK,24.0%
+Freminet,4,Fontaine,Cryo,Claymore,2023-09-05,False,12071,254,708,ATK,24.0%
+Furina,5,Fontaine,Hydro,Sword,2023-11-08,True,15307,243,695,CRIT Rate,19.2%
+Ganyu,5,Liyue,Cryo,Bow,2021-01-12,True,9797,335,630,CRIT DMG,38.4%
+Gorou,4,Inazuma,Geo,Bow,2021-12-14,False,9570,183,648,Geo DMG Bonus,24.0%
+Hu Tao,5,Liyue,Pyro,Polearm,2021-03-02,True,15552,106,876,CRIT DMG,38.4%
+Jean,5,Mondstadt,Anemo,Sword,2020-09-28,False,14695,239,769,Healing Bonus,22.2%
+Kaedehara Kazuha,5,Inazuma,Anemo,Sword,2021-06-29,True,13348,297,807,Elemental Mastery,115.2
+Kaeya,4,Mondstadt,Cryo,Sword,2020-09-28,False,11636,223,792,Energy Recharge,26.7%
+Kamisato Ayaka,5,Inazuma,Cryo,Sword,2021-07-21,True,12858,342,784,CRIT DMG,38.4%
+Kamisato Ayato,5,Inazuma,Hydro,Sword,2022-04-30,True,13715,299,769,CRIT DMG,38.4%
+Kaveh,4,Sumeru,Dendro,Claymore,2023-05-02,False,11962,233,750,Elemental Mastery,96.0
+Keqing,5,Liyue,Electro,Sword,2020-09-28,False,13103,323,799,CRIT DMG,38.4%
+Kirara,4,Inazuma,Dendro,Sword,2023-05-24,False,12179,223,546,HP,24.0%
+Klee,5,Mondstadt,Pyro,Catalyst,2020-10-20,True,10287,311,615,Pyro DMG Bonus,28.8%
+Kujou Sara,4,Inazuma,Electro,Bow,2021-09-01,False,9570,195,628,ATK,24.0%
+Kuki Shinobu,4,Inazuma,Electro,Sword,2022-06-21,False,12288,212,750,HP,24.0%
+Layla,4,Sumeru,Cryo,Sword,2022-11-18,False,11092,216,655,HP,24.0%
+Lisa,4,Mondstadt,Electro,Catalyst,2020-09-28,False,9570,232,573,Elemental Mastery,96.0
+Lynette,4,Fontaine,Anemo,Sword,2023-08-16,False,12397,231,711,Anemo DMG Bonus,24.0%
+Lyney,5,Fontaine,Pyro,Bow,2023-08-16,True,11021,318,537,CRIT Rate,19.2%
+Mika,4,Mondstadt,Cryo,Polearm,2023-03-21,False,12506,223,713,HP,24.0%
+Mona,5,Mondstadt,Hydro,Catalyst,2020-09-28,False,10409,287,653,Energy Recharge,32.0%
+Nahida,5,Sumeru,Dendro,Catalyst,2022-11-02,True,10360,298,630,Elemental Mastery,115.2
+Nilou,5,Sumeru,Hydro,Sword,2022-10-14,True,15184,229,728,HP,28.8%
+Ningguang,4,Liyue,Geo,Catalyst,2020-09-28,False,9787,212,573,Geo DMG Bonus,24.0%
+Noelle,4,Mondstadt,Geo,Claymore,2020-09-28,False,12071,191,799,DEF,30.0%
+Neuvillette,5,Fontaine,Hydro,Catalyst,2023-09-27,True,14695,208,576,CRIT DMG,38.4%
+Qiqi,5,Liyue,Cryo,Sword,2020-09-28,False,12368,287,922,Healing Bonus,22.2%
+Raiden Shogun,5,Inazuma,Electro,Polearm,2021-09-01,True,12907,337,789,Energy Recharge,32.0%
+Razor,4,Mondstadt,Electro,Claymore,2020-09-28,False,11962,234,751,Physical DMG Bonus,30.0%
+Rosaria,4,Mondstadt,Cryo,Polearm,2021-04-06,False,12289,240,710,ATK,24.0%
+Sangonomiya Kokomi,5,Inazuma,Hydro,Catalyst,2021-09-21,True,13471,234,657,Hydro DMG Bonus,28.8%
+Sayu,4,Inazuma,Anemo,Claymore,2021-08-10,False,11854,244,745,Elemental Mastery,96.0
+Shenhe,5,Liyue,Cryo,Polearm,2022-01-05,True,12993,304,830,ATK,28.8%
+Shikanoin Heizou,4,Inazuma,Anemo,Catalyst,2022-07-13,False,10657,225,683,Anemo DMG Bonus,24.0%
+Sucrose,4,Mondstadt,Anemo,Catalyst,2020-09-28,False,9243,170,703,Anemo DMG Bonus,24.0%
+Tartaglia,5,Snezhnaya,Hydro,Bow,2020-11-11,True,13103,301,815,Hydro DMG Bonus,28.8%
+Thoma,4,Inazuma,Pyro,Polearm,2021-10-02,False,10331,202,751,ATK,24.0%
+Tighnari,5,Sumeru,Dendro,Bow,2022-08-24,False,10849,267,630,Dendro DMG Bonus,28.8%
+"Traveler (Aether, Anemo)",5,Unknown,Anemo,Sword,2020-09-28,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Lumine, Anemo)",5,Unknown,Anemo,Sword,2020-09-28,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Aether, Geo)",5,Unknown,Geo,Sword,2020-09-28,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Lumine, Geo)",5,Unknown,Geo,Sword,2020-09-28,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Aether, Electro)",5,Unknown,Electro,Sword,2021-07-21,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Lumine, Electro)",5,Unknown,Electro,Sword,2021-07-21,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Aether, Dendro)",5,Unknown,Dendro,Sword,2022-08-23,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Lumine, Dendro)",5,Unknown,Dendro,Sword,2022-08-23,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Aether, Hydro)",5,Unknown,Hydro,Sword,2023-08-16,Unknown,10875,212,683,ATK,24.0%
+"Traveler (Lumine, Hydro)",5,Unknown,Hydro,Sword,2023-08-16,Unknown,10875,212,683,ATK,24.0%
+Venti,5,Mondstadt,Anemo,Bow,2020-09-28,True,10531,263,669,Energy Recharge,32.0%
+Wanderer,5,Sumeru,Anemo,Catalyst,2022-12-07,True,10164,327,607,CRIT Rate,19.2%
+Wriothesley,5,Fontaine,Cryo,Catalyst,2023-10-17,True,13592,310,763,CRIT DMG,38.4%
+Xiangling,4,Liyue,Pyro,Polearm,2020-09-28,False,10875,225,669,Elemental Mastery,96.0
+Xiao,5,Liyue,Anemo,Polearm,2021-02-03,True,12736,349,799,CRIT Rate,19.2%
+Xingqiu,4,Liyue,Hydro,Sword,2020-09-28,False,10223,202,758,ATK,24.0%
+Xinyan,4,Liyue,Pyro,Claymore,2020-12-01,False,11201,249,799,ATK,24.0%
+Yae Miko,5,Inazuma,Electro,Catalyst,2022-02-16,True,10372,340,569,CRIT Rate,19.2%
+Yanfei,4,Liyue,Pyro,Catalyst,2021-04-28,False,9352,240,587,Pyro DMG Bonus,24.0%
+Yaoyao,4,Liyue,Dendro,Polearm,2023-01-18,False,12288,212,750,HP,24.0%
+Yelan,5,Liyue,Hydro,Bow,2022-05-31,True,14450,244,548,CRIT Rate,19.2%
+Yoimiya,5,Inazuma,Pyro,Bow,2021-08-10,True,10164,323,615,CRIT Rate,19.2%
+Yun Jin,4,Liyue,Geo,Polearm,2022-01-05,False,10657,191,734,Energy Recharge,26.7%
+Zhongli,5,Liyue,Geo,Polearm,2020-12-01,True,14695,251,738,Geo DMG Bonus,28.8%
